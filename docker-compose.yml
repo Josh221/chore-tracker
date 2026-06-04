@@ -1,0 +1,12 @@
+services:
+  chore-tracker:
+    build: .
+    image: chore-tracker
+    container_name: chore-tracker
+    ports:
+      - "4000:4000"          # host:container — reach it at http://<machine-ip>:4000
+    volumes:
+      - ./data:/app/data     # chores.db lives here on the host (easy to back up)
+    environment:
+      - DB_PATH=/app/data/chores.db
+    restart: unless-stopped  # auto-starts on boot, restarts on crash

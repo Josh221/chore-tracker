@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#11131a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Chore Tracker</title>
+</head>
+<body>
+  <header id="appHeader">
+    <button class="nav-arrow" id="prevBtn" aria-label="Previous">‹</button>
+    <h1 id="headerTitle">Chores</h1>
+    <button class="nav-arrow" id="nextBtn" aria-label="Next">›</button>
+  </header>
+
+  <main id="view"></main>
+
+  <nav id="tabbar">
+    <button class="tab active" data-tab="today"><span class="ic">✓</span><span>Today</span></button>
+    <button class="tab" data-tab="month"><span class="ic">▦</span><span>Month</span></button>
+    <button class="tab" data-tab="stats"><span class="ic">★</span><span>Stats</span></button>
+    <button class="tab" data-tab="manage"><span class="ic">⚙</span><span>Manage</span></button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
