@@ -45,15 +45,15 @@ Docker uses). Set `DB_PATH=/some/path/chores.db` to override the location.
 
 ## Use it from your phones
 
-Both phones must be on the **same Wi-Fi** as this machine. Open:
+Both phones must be on the **same Wi-Fi** as this machine. Find this machine's
+LAN IP with `hostname -I`, then open (replacing with your own IP):
 
 ```
-http://10.0.20.101:4000
+http://<your-machine-ip>:4000     # e.g. http://192.168.1.50:4000
 ```
 
-(That's this machine's current LAN IP. If it changes, find the new one with
-`hostname -I`. To avoid it changing, set a static IP / DHCP reservation in your
-router for this machine.)
+(To stop the IP changing, set a static IP / DHCP reservation for this machine
+in your router.)
 
 **Install it like an app:**
 - iPhone (Safari): Share → *Add to Home Screen*
